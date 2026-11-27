@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Configura tu Viaje Personalizado - SuizaTrip</title>
+    <meta name="description" content="Formulario de solicitud y configuración de itinerarios a medida por Suiza.">
+    <meta name="author" content="Florencia Crespo">
+    <meta property="og:title" content="Configura tu Viaje Personalizado - SuizaTrip">
+    <meta property="og:description" content="Solicita y personaliza tu itinerario sorpresa por Suiza según tus fechas y presupuesto.">
+  </head>
+  <body id="arriba">
+
+    <!-- Enlace de accesibilidad para navegación por teclado -->
+    <a href="#contenido-principal">Saltar al formulario principal</a>
+
+    <header>
+      <p><strong><a href="index.html">SuizaTrip</a></strong></p>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="modos.html">Modos de Viaje</a></li>
+          <li><a href="tabla.html">Presupuestos</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><strong aria-current="page">Reserva / Solicitud</strong></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido-principal">
+      <h1>Diseña tu Viaje a Suiza a Medida</h1>
+      <p>Completa el siguiente formulario para generar tu propuesta de itinerario personalizada. Los campos marcados con (*) son obligatorios.</p>
+
+      <!-- Adaptado a method="get" para despliegue estático en GitHub Pages -->
+      <form method="get">
+
+        <!-- BLOQUE 1: DATOS DE CONTACTO -->
+        <fieldset>
+          <legend>1. Datos de Contacto del Titular</legend>
+
+          <p>
+            <label for="nombre">Nombre completo *</label><br>
+            <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="60" autocomplete="name" aria-describedby="nombre-help">
+            <br>
+            <small id="nombre-help">Introduce tu nombre y apellidos reales.</small>
+          </p>
+
+          <p>
+            <label for="fecha-nacimiento">Fecha de nacimiento *</label><br>
+            <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" required min="1920-01-01" max="2008-11-23" autocomplete="bday" aria-describedby="nacimiento-help">
+            <br>
+            <small id="nacimiento-help">Debes ser mayor de edad (18 años cumplidos) y no introducir una fecha futura.</small>
+          </p>
+
+          <p>
+            <label for="email">Correo electrónico *</label><br>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-help">
+            <br>
+            <small id="email-help">Ejemplo: viajero@ejemplo.com. Recibirás aquí tu itinerario.</small>
+          </p>
+
+          <p>
+            <label for="telefono">Teléfono de contacto *</label><br>
+            <input type="tel" id="telefono" name="telefono" required pattern="^\+34 [6-9][0-9]{2} [0-9]{3} [0-9]{3}$" placeholder="+34 666 777 888" autocomplete="tel" aria-describedby="tel-help">
+            <br>
+            <small id="tel-help">Formato español obligatorio (empezando por 6, 7, 8 o 9): +34 666 777 888</small>
+          </p>
+
+          <p>
+            <label for="cp">Código postal *</label><br>
+            <input type="text" id="cp" name="cp" required pattern="^[0-9]{5}$" placeholder="00000" autocomplete="postal-code" aria-describedby="cp-help">
+            <br>
+            <small id="cp-help">Introduce tu código postal de 5 dígitos.</small>
+          </p>
+        </fieldset>
+
+        <br>
+
+        <!-- BLOQUE 2: DETALLES DEL VIAJE (MÁXIMO 5 DÍAS) -->
+        <fieldset>
+          <legend>2. Configuración del Itinerario</legend>
+
+          <p>
+            <label for="fecha-salida">Fecha de inicio del viaje *</label><br>
+            <input type="date" id="fecha-salida" name="fecha-salida" required min="2026-11-24" aria-describedby="fecha-help">
+            <br>
+            <small id="fecha-help">La fecha debe ser posterior a la fecha actual.</small>
+          </p>
+
+          <p>
+            <label for="duracion">Duración de la estancia (días) *</label><br>
+            <input type="number" id="duracion" name="duracion" required min="1" max="5" value="3" aria-describedby="duracion-help">
+            <br>
+            <small id="duracion-help">Mínimo 1 día, máximo 5 días por itinerario.</small>
+          </p>
+
+          <p>
+            <label for="modo-viaje">Modo de viaje principal *</label><br>
+            <select id="modo-viaje" name="modo-viaje" required aria-describedby="modo-help">
+              <option value="" disabled selected>-- Selecciona un modo --</option>
+              <option value="postureta">Modo Postureta (Lujo, ciudades y spots fotogénicos)</option>
+              <option value="mochilero">Modo Mochilero (Naturaleza, albergues y rutas económicas)</option>
+              <option value="aventura">Modo Aventura (Deportes de riesgo y alta montaña)</option>
+              <option value="fotografo">Modo Fotógrafo (Lagos, castillos y paisajes de postal)</option>
+            </select>
+            <br>
+            <small id="modo-help">Elige la experiencia principal que define tu viaje.</small>
+          </p>
+        </fieldset>
+
+        <br>
+
+        <!-- BLOQUE 3: PRESUPUESTO Y EXTRAS (PRECIOS POR DÍA) -->
+        <fieldset>
+          <legend>3. Presupuesto y Opciones Adicionales</legend>
+
+          <fieldset>
+            <legend>Nivel de presupuesto estimado *</legend>
+            <p>
+              <input type="radio" id="pres-bajo" name="presupuesto" value="economico" required>
+              <label for="pres-bajo">Económico (hasta 1.000 €)</label>
+            </p>
+            <p>
+              <input type="radio" id="pres-medio" name="presupuesto" value="estandar">
+              <label for="pres-medio">Estándar (1.000 € - 2.500 €)</label>
+            </p>
+            <p>
+              <input type="radio" id="pres-alto" name="presupuesto" value="premium">
+              <label for="pres-alto">Premium / Lujo (Más de 2.500 €)</label>
+            </p>
+          </fieldset>
+
+          <br>
+
+          <fieldset>
+            <legend>Servicios opcionales (Precios orientativos por día - 2026)</legend>
+            <p>
+              <input type="checkbox" id="extra-swiss-pass" name="extras[]" value="swiss-pass" aria-describedby="pass-help">
+              <label for="extra-swiss-pass">Incluir pase de tren Swiss Travel Pass</label><br>
+              <small id="pass-help">Aprox. 85 CHF por día (desde CHF 254 para el pase mínimo de 3 días en 2ª clase). Incluye transporte ilimitado y 500 museos.</small>
+            </p>
+            <p>
+              <input type="checkbox" id="extra-seguro" name="extras[]" value="seguro-medico" aria-describedby="seguro-help">
+              <label for="extra-seguro">Seguro médico y de cancelación de viaje</label><br>
+              <small id="seguro-help">Aprox. 3,50 € a 5 € por día (15–25 € en total para 5 días). Cobertura médica &gt;300.000 € y rescate en helicóptero (Suiza no es UE).</small>
+            </p>
+            <p>
+              <input type="checkbox" id="extra-guia" name="extras[]" value="guia-alpino" aria-describedby="guia-help">
+              <label for="extra-guia">Acompañamiento por guía alpino certificado (IFMGA)</label><br>
+              <small id="guia-help">Desde aprox. 700–800 CHF por día (tarifa para 1–2 personas). Sujeto a la dificultad técnica de la actividad.</small>
+            </p>
+          </fieldset>
+
+          <br>
+
+          <p>
+            <label for="observaciones">Peticiones especiales o comentarios</label><br>
+            <textarea id="observaciones" name="observaciones" rows="5" cols="50" maxlength="500" aria-describedby="obs-help" placeholder="Ej: Solo 2ª clase en trenes, experiencia de freeride, exclusiones médicas..."></textarea>
+            <br>
+            <small id="obs-help">Máximo 500 caracteres.</small>
+          </p>
+        </fieldset>
+
+        <br>
+
+        <!-- BLOQUE 4: CONDICIONES Y BOTONES -->
+        <fieldset>
+          <legend>4. Confirmación</legend>
+          <p>
+            <input type="checkbox" id="terminos" name="terminos" required aria-describedby="terminos-help">
+            <label for="terminos">Acepto la política de privacidad y declaro que los datos facilitados son veraces *</label>
+            <br>
+            <small id="terminos-help">Debes aceptar los términos para que podamos procesar tu solicitud de viaje.</small>
+          </p>
+
+          <p>
+            <button type="submit">Enviar Solicitud de Viaje</button>
+            <button type="reset">Limpiar Formulario</button>
+          </p>
+        </fieldset>
+
+      </form>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+      <p><a href="#arriba">Volver al principio</a></p>
+      <p><small>Proyecto académico creado por Florencia Crespo para el módulo de Lenguajes de Marcas. Curso 2026-2027.</small></p>
+    </footer>
+
+  </body>
+</html>

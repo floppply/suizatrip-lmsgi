@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Desglose de Presupuestos - SuizaTrip</title>
+    <meta name="description" content="Tabla comparativa de presupuestos diarios estimados por modo de viaje en SuizaTrip.">
+  </head>
+  <body id="arriba">
+    <!-- Enlace accesible de salto al contenido -->
+    <a href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header>
+      <p><strong><a href="index.html">SuizaTrip</a></strong></p>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="modos.html">Modos de Viaje</a></li>
+          <li><strong aria-current="page">Presupuestos</strong></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="formulario.html">Reserva / Solicitud</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido-principal">
+      <h1>Análisis de costes y presupuestos</h1>
+      
+      <!-- Práctica 3.1: Tabla de datos complejos accesible -->
+      <section aria-labelledby="seccion-tabla">
+        <h2 id="seccion-tabla">Presupuesto diario estimado por modo de viaje</h2>
+        <table border="1">
+          <caption>Estimación de costes diarios (en Francos Suizos - CHF)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Categoría de gasto</th>
+              <th scope="col">Mochilero</th>
+              <th scope="col">Aventura</th>
+              <th scope="col">Fotógrafo</th>
+              <th scope="col">Postureta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Alojamiento</th>
+              <td>40</td>
+              <td>70</td>
+              <td>120</td>
+              <td>250</td>
+            </tr>
+            <tr>
+              <th scope="row">Comida</th>
+              <td>20</td>
+              <td>40</td>
+              <td>70</td>
+              <td>120</td>
+            </tr>
+            <tr>
+              <th scope="row">Transporte local</th>
+              <td>15</td>
+              <td>30</td>
+              <td>40</td>
+              <td>60</td>
+            </tr>
+            <tr>
+              <th scope="row">Actividades</th>
+              <td>0</td>
+              <td>50</td>
+              <td>40</td>
+              <td>100</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">Total Diario Estimado</th>
+              <td>75</td>
+              <td>190</td>
+              <td>270</td>
+              <td>530</td>
+            </tr>
+          </tfoot>
+        </table>
+        
+        <p><small><em>Los importes son estimaciones orientativas por persona y día. El coste real puede variar según el destino, la temporada, el alojamiento y las actividades seleccionadas. No incluyen el transporte internacional hasta Suiza.</em></small></p>
+      </section>
+    </main>
+
+    <footer>
+      <p><a href="#arriba">Volver al principio</a></p>
+      <p><small>Proyecto académico creado por Florencia Crespo para el módulo de Lenguajes de Marcas.</small></p>
+    </footer>
+  </body>
+</html>
