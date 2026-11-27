@@ -1,7 +1,7 @@
 # SuizaTrip - Viajes Sorpresa
 **Autora:** Florencia Crespo  
 **Módulo:** Lenguajes de Marcas y Sistemas de Gestión de Información (LMSGI)  
-**Web publicada (GitHub Pages):** [https://TU-USUARIO.github.io/TU-REPOSITORIO/](https://TU-USUARIO.github.io/TU-REPOSITORIO/)
+**Web publicada (GitHub Pages):** [https://floppply.github.io/suizatrip-lmsgi/](https://floppply.github.io/suizatrip-lmsgi/)
 
 ## 1. Descripción del Proyecto y Estructura de Páginas (Temas 2 a 4)
 SuizaTrip es una plataforma web desarrollada en HTML5 semántico puro que genera viajes sorpresa por Suiza de entre 1 y 5 días según las preferencias y presupuesto del viajero.
