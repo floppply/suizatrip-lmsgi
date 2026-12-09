@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SuizaTrip - Viajes Sorpresa</title>
+    <link rel="stylesheet" href="styles.css">
     <!-- Metadatos básicos y Open Graph (Actividad C3) -->
     <meta name="description" content="SuizaTrip es una plataforma interactiva que genera viajes sorpresa por Suiza de entre 2 y 5 días.">
     <meta name="author" content="Florencia Crespo">
@@ -12,11 +13,17 @@
   </head>
   <body id="arriba">
     <!-- Enlace accesible de salto obligatorio (Actividad C5) -->
-    <a href="#contenido-principal">Saltar al contenido principal</a>
+    <a href="#contenido-principal" class="sr-only">Saltar al contenido principal</a>
 
     <header>
       <!-- Nombre del sitio sin hiperenlace por ser la página principal -->
-      <p><strong>SuizaTrip</strong></p>
+      <p class="brand">
+        <svg class="brand-logo" viewBox="0 0 36 32" width="32" height="28" aria-hidden="true">
+          <rect x="0" y="0" width="36" height="32" rx="6" fill="#D9271C"/>
+          <path d="M15 6h6v7h7v6h-7v7h-6v-7H8v-6h7V6z" fill="#FFFFFF"/>
+        </svg>
+        <strong>Suiza<span>Trip</span></strong>
+      </p>
       <!-- Menú de navegación principal -->
       <nav aria-label="Navegación principal">
         <ul>
@@ -39,10 +46,10 @@
         <img src="img/lucerna.png" alt="Paisaje del lago de Lucerna rodeado de montañas alpinas en Suiza" width="400">
       </section>
 
-      <section aria-labelledby="concepto-titulo">
+      <section class="card" data-state="default" aria-labelledby="concepto-titulo">
         <h2 id="concepto-titulo">¿Cómo funciona SuizaTrip?</h2>
         <p>Introduce la duración de tu escapada (entre 1 y 5 días), tu presupuesto estimado y la experiencia que buscas. El sistema se encargará del resto proponiéndote un itinerario único.</p>
-        <p><a href="viaje-detalle.html">Ver ejemplo de itinerario sorpresa: 3 días en Lucerna</a></p>
+        <p><a href="viaje-detalle.html" class="btn" data-state="default">Ver ejemplo de itinerario sorpresa: 3 días en Lucerna</a></p>
       </section>
     </main>
 

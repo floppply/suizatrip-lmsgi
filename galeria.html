@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Galería de Destinos - SuizaTrip</title>
+    <link rel="stylesheet" href="styles.css">
     <meta name="description" content="Galería multimedia con los destinos de Suiza clasificados por modo de viaje.">
     <meta name="author" content="Florencia Crespo">
     <meta property="og:title" content="Galería de Destinos - SuizaTrip">
@@ -47,10 +48,18 @@
   </head>
   <body id="arriba">
     <!-- Enlace accesible de salto al contenido -->
-    <a href="#contenido-principal">Saltar al contenido principal</a>
+    <a href="#contenido-principal" class="sr-only">Saltar al contenido principal</a>
 
     <header>
-      <p><strong><a href="index.html">SuizaTrip</a></strong></p>
+      <p class="brand">
+        <a href="index.html">
+          <svg class="brand-logo" viewBox="0 0 36 32" width="32" height="28" aria-hidden="true">
+            <rect x="0" y="0" width="36" height="32" rx="6" fill="#D9271C"/>
+            <path d="M15 6h6v7h7v6h-7v7h-6v-7H8v-6h7V6z" fill="#FFFFFF"/>
+          </svg>
+          <strong>Suiza<span>Trip</span></strong>
+        </a>
+      </p>
       <nav aria-label="Navegación principal">
         <ul>
           <li><a href="index.html">Inicio</a></li>
@@ -72,7 +81,8 @@
       <section aria-labelledby="modo-postureta">
         <h2 id="modo-postureta">Modo Postureta: Exclusividad y popularidad</h2>
         
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Postureta</span>
           <h3>La histórica ciudad de Berna</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/berna-1920w.jpg">
@@ -82,7 +92,8 @@
           <p>La capital suiza es el destino postureta por excelencia. Tiendas exclusivas, calles medievales y el encanto del río Aar en una ciudad llena de vida.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Postureta</span>
           <h3>El lujo de Zúrich</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/zurich-1920w.jpg">
@@ -92,7 +103,8 @@
           <p>Perfecto para quienes buscan restaurantes premium, compras en la Bahnhofstrasse y paseos elegantes junto al lago.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Postureta</span>
           <h3>St. Moritz, el resort alpino</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/stmoritz-1920w.jpg">
@@ -111,7 +123,8 @@
       <section aria-labelledby="modo-mochilero">
         <h2 id="modo-mochilero">Modo Mochilero: Naturaleza al mejor precio</h2>
         
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Mochilero</span>
           <h3>Valle de Lauterbrunnen</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/lauterbrunnen-1920w.jpg">
@@ -121,7 +134,8 @@
           <p>Conocido como el valle de las 72 cascadas. El senderismo es espectacular y totalmente gratuito. Ideal para viajar con poco presupuesto.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Mochilero</span>
           <h3>Interlaken y sus lagos</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/interlaken-1920w.jpg">
@@ -131,7 +145,8 @@
           <p>La base perfecta para mochileros. Está lleno de albergues económicos y ofrece acceso rápido a miradores increíbles.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Mochilero</span>
           <h3>El pueblo medieval de Gruyères</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/gruyeres-1920w.jpg">
@@ -150,7 +165,8 @@
       <section aria-labelledby="modo-aventura">
         <h2 id="modo-aventura">Modo Aventura: Adrenalina pura</h2>
         
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Aventura</span>
           <h3>Zermatt y el Matterhorn</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/zermatt-1920w.jpg">
@@ -160,7 +176,8 @@
           <p>El desafío definitivo para los amantes de la montaña y el trekking extremo, bajo la atenta mirada del pico más famoso de Suiza.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Aventura</span>
           <h3>Glaciares de Grindelwald</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/grindelwald-1920w.jpg">
@@ -170,7 +187,8 @@
           <p>Tirolinas de vértigo, puentes colgantes sobre el vacío y rutas por glaciares. Aquí el pulso se acelera en cada paso.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Aventura</span>
           <h3>Rafting en el río Lütschine</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/lutschine-1920w.jpg">
@@ -189,17 +207,19 @@
       <section aria-labelledby="modo-fotografo">
         <h2 id="modo-fotografo">Modo Fotógrafo: Paisajes de postal</h2>
         
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Fotógrafo</span>
           <h3>El Lago de Lucerna</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/lucerna-1920w.jpg">
             <source media="(min-width: 768px)" srcset="img/lucerna-768w.jpg">
             <img src="img/lucerna-480w.jpg" alt="Vista panorámica del lago de Lucerna reflejando las montañas." width="600">
           </picture>
-          <p>El agua cristalina refleja la inmensidad de los Alpes creando un espejo natural perfecto para cualquier objetivo fotográfico. <a href="viaje-detalle.html">Ver itinerario detallado de 3 días en Lucerna</a>.</p>
+          <p>El agua cristalina refleja la inmensidad de los Alpes creando un espejo natural perfecto para cualquier objetivo fotográfico. <a href="viaje-detalle.html" class="btn" data-state="default">Ver itinerario detallado de 3 días en Lucerna</a>.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Fotógrafo</span>
           <h3>Castillo de Chillon</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/chillon-1920w.jpg">
@@ -209,7 +229,8 @@
           <p>Situado sobre el lago Lemán, es el edificio histórico más fotografiado de Suiza, especialmente durante las horas del atardecer.</p>
         </article>
 
-        <article>
+        <article class="card" data-state="default">
+          <span class="badge" data-state="default">Modo Fotógrafo</span>
           <h3>El azul del Oeschinensee</h3>
           <picture>
             <source media="(min-width: 1200px)" srcset="img/oeschinensee-1920w.jpg">

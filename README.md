@@ -13,6 +13,8 @@ El sitio consta de las siguientes vistas enlazadas entre sí mediante rutas rela
 * **`galeria.html`:** Galería multimedia adaptable con `<picture>` y `<source>` (puntos de ruptura en `768px` y `1200px`) y datos estructurados JSON-LD (`@graph` con `CollectionPage` y `Product`).
 * **`viaje-detalle.html`:** Ficha semántica de ejemplo de un itinerario sorpresa de 3 días en Lucerna para el Modo Fotógrafo.
 * **`formulario.html`:** Formulario accesible para configurar y solicitar un viaje a medida con validaciones nativas HTML5 (fecha de nacimiento con mayoría de edad, patrón telefónico español, código postal y fechas futuras de salida).
+* **`styles.css`:** Hoja de estilos externa única con sistema de tokens de diseño en `:root` (colores editoriales suizos, espaciado modular, tipografía y radios) y componentes reutilizables (`.btn`, `.card`, `.badge`) gestionados mediante atributos `data-state` y foco accesible (`:focus-visible`).
+* **`docs/`:** Documentación técnica del proyecto, decisiones de diseño CSS (`css_decisiones.md`), casos de prueba, licencias de recursos y registro crítico de uso de IA (`registre_ia.md`).
 
 ## 2. Adaptación Técnica para Despliegue en GitHub Pages
 GitHub Pages aloja exclusivamente sitios web estáticos y no dispone de backend para procesar peticiones HTTP `POST`. Para evitar el error `405 Method Not Allowed` al enviar el formulario en producción, en `formulario.html` se ha configurado el envío mediante `method="get"` (sin atributo `action` hacia un script de servidor), permitiendo simular la transmisión de parámetros en la URL de forma funcional.

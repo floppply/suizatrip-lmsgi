@@ -4,14 +4,23 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Desglose de Presupuestos - SuizaTrip</title>
+    <link rel="stylesheet" href="styles.css">
     <meta name="description" content="Tabla comparativa de presupuestos diarios estimados por modo de viaje en SuizaTrip.">
   </head>
   <body id="arriba">
     <!-- Enlace accesible de salto al contenido -->
-    <a href="#contenido-principal">Saltar al contenido principal</a>
+    <a href="#contenido-principal" class="sr-only">Saltar al contenido principal</a>
 
     <header>
-      <p><strong><a href="index.html">SuizaTrip</a></strong></p>
+      <p class="brand">
+        <a href="index.html">
+          <svg class="brand-logo" viewBox="0 0 36 32" width="32" height="28" aria-hidden="true">
+            <rect x="0" y="0" width="36" height="32" rx="6" fill="#D9271C"/>
+            <path d="M15 6h6v7h7v6h-7v7h-6v-7H8v-6h7V6z" fill="#FFFFFF"/>
+          </svg>
+          <strong>Suiza<span>Trip</span></strong>
+        </a>
+      </p>
       <nav aria-label="Navegación principal">
         <ul>
           <li><a href="index.html">Inicio</a></li>
@@ -29,7 +38,7 @@
       <!-- Práctica 3.1: Tabla de datos complejos accesible -->
       <section aria-labelledby="seccion-tabla">
         <h2 id="seccion-tabla">Presupuesto diario estimado por modo de viaje</h2>
-        <table border="1">
+        <table>
           <caption>Estimación de costes diarios (en Francos Suizos - CHF)</caption>
           <thead>
             <tr>

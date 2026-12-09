@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Viaje sorpresa a Lucerna - SuizaTrip</title>
+    <link rel="stylesheet" href="styles.css">
     <meta name="description" content="Itinerario detallado de 3 días en Lucerna para el Modo Fotógrafo en SuizaTrip.">
     <meta name="author" content="Florencia Crespo">
     <meta property="og:title" content="Viaje sorpresa a Lucerna - SuizaTrip">
@@ -11,10 +12,18 @@
   </head>
   <body id="arriba">
     <!-- Enlace accesible de salto inicial -->
-    <a href="#contenido-principal">Saltar al contenido principal</a>
+    <a href="#contenido-principal" class="sr-only">Saltar al contenido principal</a>
 
     <header>
-      <p><strong><a href="index.html">SuizaTrip</a></strong></p>
+      <p class="brand">
+        <a href="index.html">
+          <svg class="brand-logo" viewBox="0 0 36 32" width="32" height="28" aria-hidden="true">
+            <rect x="0" y="0" width="36" height="32" rx="6" fill="#D9271C"/>
+            <path d="M15 6h6v7h7v6h-7v7h-6v-7H8v-6h7V6z" fill="#FFFFFF"/>
+          </svg>
+          <strong>Suiza<span>Trip</span></strong>
+        </a>
+      </p>
       <nav aria-label="Navegación principal">
         <ul>
           <li><a href="index.html">Inicio</a></li>
@@ -31,7 +40,7 @@
       <article>
         <header>
           <h1>Viaje sorpresa a Lucerna</h1>
-          <p>Itinerario de 3 días en <strong>Modo Fotógrafo</strong></p>
+          <p>Itinerario de 3 días en <strong><span class="badge" data-state="active">Modo Fotógrafo</span></strong></p>
         </header>
 
         <!-- Actividad C4: Recurso multimedia accesible con <figure> y <figcaption> -->
@@ -43,7 +52,7 @@
         <p>Este viaje está pensado para descubrir miradores, lagos, localizaciones fotogénicas y paisajes naturales de Lucerna. El presupuesto y el alojamiento se adaptan a lo solicitado por el usuario, para que la experiencia encaje con sus preferencias.</p>
 
         <!-- Secciones internas con jerarquía de encabezados h2 -->
-        <section aria-labelledby="dia1-titulo">
+        <section class="card" data-state="default" aria-labelledby="dia1-titulo">
           <h2 id="dia1-titulo">Día 1: El centro histórico y el lago</h2>
           <p>Comienza el viaje recorriendo el casco antiguo de Lucerna y capturando sus edificios históricos junto al agua.</p>
           <ul>
@@ -53,7 +62,7 @@
           </ul>
         </section>
 
-        <section aria-labelledby="dia2-titulo">
+        <section class="card" data-state="default" aria-labelledby="dia2-titulo">
           <h2 id="dia2-titulo">Día 2: Montaña y panorámicas alpinas</h2>
           <p>Explora las alturas cercanas para disfrutar de vistas amplias y de la luz cambiante sobre los Alpes.</p>
           <ul>
@@ -63,7 +72,7 @@
           </ul>
         </section>
 
-        <section aria-labelledby="dia3-titulo">
+        <section class="card" data-state="default" aria-labelledby="dia3-titulo">
           <h2 id="dia3-titulo">Día 3: Naturaleza y pueblos junto al agua</h2>
           <p>Termina el itinerario fotografiando la naturaleza y los pequeños pueblos de las orillas del lago.</p>
           <ul>
