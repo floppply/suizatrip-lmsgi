@@ -3,9 +3,9 @@
    ========================================================================== */
 :root {
   /* 1. Colores extraídos de la identidad visual (Contraste WCAG AA/AAA) */
-  --color-primary: #c82318;       /* Rojo suizo (5.50:1 sobre blanco) */
+  --color-primary: #c82318;       /* Rojo suizo (5.66:1 sobre blanco) */
   --color-primary-dark: #9e1910;  /* Rojo suizo oscuro para hover/active */
-  --color-navy: #1b4974;          /* Azul marino alpino de la presentación (9.21:1) */
+  --color-navy: #1b4974;          /* Azul marino alpino de la presentación (9.32:1) */
   --color-navy-dark: #133556;     /* Azul marino profundo para foco y contraste */
   --color-bg: #ffffff;            /* Lienzo editorial blanco */
   --color-surface: #f3f5f8;       /* Superficie gris suave de tarjetas y celdas */
