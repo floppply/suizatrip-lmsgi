@@ -30,3 +30,11 @@
 ## Criterio Propio y Ajustes Manuales sobre la Propuesta Inicial
 
 * **Rediseño manual de la paleta cromática:** La primera propuesta de estilos generada por IA utilizaba un fondo gris azulado genérico (`#f1f5f9`) con predominio de azul (`#0f4c81`) y sombras flotantes muy marcadas. La descarté y redefiní manualmente los tokens en `:root` inspirándome en la identidad editorial de mi presentación sobre Suiza: lienzo blanco limpio (`#ffffff`), superficies neutras suaves (`#f3f5f8`), protagonismo del rojo suizo (`#c82318`) y azul marino alpino (`#1b4974`), verificando todos los contrastes en WebAIM (`>= 4.5:1`).
+
+## Interacción 3: Maquetación fluida en porcentaje y rejillas editoriales en todas las vistas
+
+* **Prompt utilizado:**
+  > `@workspace Aplica las nuevas clases de maquetación editorial ya definidas en styles.css (.page-header, .gallery-grid, .cards-grid, .kpi-value, .card-footer y .form-actions) en galeria.html, viaje-detalle.html, tabla.html y formulario.html, manteniendo intactos todos los textos, atributos alt, metadatos JSON-LD, valores numéricos y atributos data-state existentes.`
+* **Supervisión y criterio propio:**
+  * Detecté manualmente que los `max-width` iniciales en píxeles (`1080px` y `480px`) limitaban la fluidez en móvil y los reescribí en porcentajes (`max-width: 92%` y `100%`).
+  * Rediseñé manualmente `index.html` y `modos.html` para eliminar viñetas sueltas (`<ul>`) y botones descolocados dentro de párrafos, delegando en Copilot únicamente la extensión homogénea de esas clases estructurales al resto de vistas y verificando el resultado en vista móvil (`Ctrl + Shift + M`) y W3C.

@@ -21,3 +21,7 @@ Se ha optado por gestionar los estados visuales mediante el atributo semántico 
 ## 3. Accesibilidad y Navegación por Teclado
 * **Foco visible (`:focus-visible`):** Contorno de `3px solid #133556` con desplazamiento (`outline-offset: 2px`) en todos los enlaces, botones y campos de formulario.
 * **Enlace de salto (`.sr-only`):** Oculto visualmente sin afectar al flujo de lectura y visible en la esquina superior izquierda al recibir foco con `Tab`.
+
+## 4. Diseño Fluido Adaptable (`max-width` en porcentaje) y Rejillas Editoriales
+* **Contenedores fluidos sin píxeles rígidos:** Tras revisar el comportamiento en pantallas estrechas, se sustituyeron los anchos fijos en píxeles por `width: 100%; max-width: 92%;` en `<main>` y `max-width: 100%;` en los controles de formulario y tablas (acompañado de `overflow-x: auto` en `@media (max-width: 48rem)`), evitando desplazamientos horizontales en móvil.
+* **Rejillas adaptables:** Se crearon `.cards-grid` y `.gallery-grid` con `grid-template-columns: repeat(auto-fit, minmax(..., 1fr))` y alineación inferior automática mediante `.card-footer` (`margin-top: auto`) para mantener todos los botones nivelados.
