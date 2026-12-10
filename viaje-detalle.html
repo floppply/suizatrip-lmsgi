@@ -38,10 +38,10 @@
     <main id="contenido-principal">
       <!-- Actividad C2: Ficha detallada semántica usando <article> -->
       <article>
-        <header>
-          <h1>Viaje sorpresa a Lucerna</h1>
+        <section class="page-header" aria-labelledby="viaje-titulo">
+          <h1 id="viaje-titulo">Viaje sorpresa a Lucerna</h1>
           <p>Itinerario de 3 días en <strong><span class="badge" data-state="active">Modo Fotógrafo</span></strong></p>
-        </header>
+        </section>
 
         <!-- Actividad C4: Recurso multimedia accesible con <figure> y <figcaption> -->
         <figure>
@@ -52,6 +52,7 @@
         <p>Este viaje está pensado para descubrir miradores, lagos, localizaciones fotogénicas y paisajes naturales de Lucerna. El presupuesto y el alojamiento se adaptan a lo solicitado por el usuario, para que la experiencia encaje con sus preferencias.</p>
 
         <!-- Secciones internas con jerarquía de encabezados h2 -->
+        <div class="cards-grid">
         <section class="card" data-state="default" aria-labelledby="dia1-titulo">
           <h2 id="dia1-titulo">Día 1: El centro histórico y el lago</h2>
           <p>Comienza el viaje recorriendo el casco antiguo de Lucerna y capturando sus edificios históricos junto al agua.</p>
@@ -81,6 +82,12 @@
             <li>Pueblo de Weggis: localizaciones fotogénicas con casas tradicionales y jardines.</li>
           </ul>
         </section>
+        </div>
+
+        <p class="form-actions">
+          <a href="formulario.html" class="btn" data-state="default">Solicitar este viaje</a>
+          <a href="modos.html" class="btn btn-secondary" data-state="default">Explorar modos de viaje</a>
+        </p>
       </article>
     </main>
 

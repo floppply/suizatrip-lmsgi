@@ -37,8 +37,10 @@
     </header>
 
     <main id="contenido-principal">
-      <h1>Diseña tu Viaje a Suiza a Medida</h1>
-      <p>Completa el siguiente formulario para generar tu propuesta de itinerario personalizada. Los campos marcados con (*) son obligatorios.</p>
+      <section class="page-header" aria-labelledby="formulario-titulo">
+        <h1 id="formulario-titulo">Diseña tu Viaje a Suiza a Medida</h1>
+        <p>Completa el siguiente formulario para generar tu propuesta de itinerario personalizada. Los campos marcados con (*) son obligatorios.</p>
+      </section>
 
       <!-- Adaptado a method="get" para despliegue estático en GitHub Pages -->
       <form method="get">
@@ -182,11 +184,11 @@
             <small id="terminos-help">Debes aceptar los términos para que podamos procesar tu solicitud de viaje.</small>
           </p>
 
-          <p>
+          <div class="form-actions">
             <button type="submit" class="btn" data-state="default">Enviar Solicitud de Viaje</button>
             <button type="reset" class="btn btn-secondary" data-state="default">Limpiar Formulario</button>
             <button type="button" class="btn" data-state="disabled" disabled>Guardar borrador (Próximamente)</button>
-          </p>
+          </div>
         </fieldset>
 
       </form>

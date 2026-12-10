@@ -33,11 +33,34 @@
     </header>
 
     <main id="contenido-principal">
-      <h1>Análisis de costes y presupuestos</h1>
+      <section class="page-header" aria-labelledby="presupuestos-titulo">
+        <h1 id="presupuestos-titulo">Análisis de costes y presupuestos</h1>
+      </section>
       
       <!-- Práctica 3.1: Tabla de datos complejos accesible -->
       <section aria-labelledby="seccion-tabla">
         <h2 id="seccion-tabla">Presupuesto diario estimado por modo de viaje</h2>
+        <section aria-labelledby="resumen-kpi">
+          <h3 id="resumen-kpi">Resumen de costes diarios por modo</h3>
+          <div class="cards-grid">
+            <article class="card" data-state="default">
+              <h4>Mochilero</h4>
+              <p class="kpi-value">85 CHF</p>
+            </article>
+            <article class="card" data-state="default">
+              <h4>Aventura</h4>
+              <p class="kpi-value">205 CHF</p>
+            </article>
+            <article class="card" data-state="default">
+              <h4>Fotógrafo</h4>
+              <p class="kpi-value">290 CHF</p>
+            </article>
+            <article class="card" data-state="default">
+              <h4>Postureta</h4>
+              <p class="kpi-value">555 CHF</p>
+            </article>
+          </div>
+        </section>
         <table>
           <caption>Estimación de costes diarios (en Francos Suizos - CHF)</caption>
           <thead>

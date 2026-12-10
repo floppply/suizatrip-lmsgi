@@ -3,15 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Catálogo de Modos - SuizaTrip</title>
+    <title>Modos de Viaje - SuizaTrip</title>
     <link rel="stylesheet" href="styles.css">
-    <meta name="description" content="Compara los diferentes modos de viaje de SuizaTrip: Mochilero, Aventura, Fotógrafo y Postureta.">
+    <meta name="description" content="Compara los cuatro estilos de viaje sorpresa disponibles en SuizaTrip: Mochilero, Aventura, Fotógrafo y Postureta.">
     <meta name="author" content="Florencia Crespo">
-    <meta property="og:title" content="Catálogo de Modos - SuizaTrip">
-    <meta property="og:description" content="Encuentra el estilo de viaje que mejor encaja con tus preferencias y presupuesto.">
   </head>
   <body id="arriba">
-    <!-- Enlace accesible de salto -->
     <a href="#contenido-principal" class="sr-only">Saltar al contenido principal</a>
 
     <header>
@@ -36,71 +33,92 @@
     </header>
 
     <main id="contenido-principal">
-      <h1>Descubre nuestros modos de viaje</h1>
+      <section class="page-header" aria-labelledby="titulo-modos">
+        <span class="badge" data-state="active">4 perfiles de ruta</span>
+        <h1 id="titulo-modos">Modos de Viaje en SuizaTrip</h1>
+        <p>Cada viajero entiende Suiza a su manera. Elige el perfil que mejor encaja contigo y nuestro sistema adaptará alojamientos, traslados y paradas sorpresa a tu ritmo.</p>
+      </section>
 
-      <!-- Actividad C1: Tabla accesible en HTML puro con borde visible -->
-      <section aria-labelledby="tabla-comparativa">
-        <h2 id="tabla-comparativa">Tabla comparativa de modos</h2>
+      <!-- CUADRÍCULA DE LOS 4 MODOS -->
+      <section aria-labelledby="detalle-modos">
+        <h2 id="detalle-modos">Detalle de las experiencias</h2>
+        <div class="cards-grid">
+          <article class="card" data-state="default">
+            <span class="badge" data-state="default">Desde 85 CHF / día</span>
+            <h3>Modo Mochilero</h3>
+            <p>Ideal para recorrer ciudades históricas y lagos optimizando el gasto mediante albergues juveniles, trenes regionales y rutas autoguiadas a pie.</p>
+            <p class="card-footer">
+              <a href="formulario.html" class="btn btn-secondary" data-state="default">Solicitar ruta Mochilero</a>
+            </p>
+          </article>
+
+          <article class="card" data-state="default">
+            <span class="badge" data-state="default">Desde 205 CHF / día</span>
+            <h3>Modo Aventura</h3>
+            <p>Pensado para amantes del senderismo alpino, teleféricos de alta montaña, glaciares y actividades al aire libre en valles como Lauterbrunnen o Zermatt.</p>
+            <p class="card-footer">
+              <a href="formulario.html" class="btn btn-secondary" data-state="default">Solicitar ruta Aventura</a>
+            </p>
+          </article>
+
+          <article class="card" data-state="default">
+            <span class="badge" data-state="active">Más solicitado · 290 CHF / día</span>
+            <h3>Modo Fotógrafo</h3>
+            <p>Dirigido a quienes buscan capturar paisajes icónicos, espejos de agua al amanecer y miradores panorámicos con horarios pensados para la mejor luz.</p>
+            <p class="card-footer">
+              <a href="viaje-detalle.html" class="btn" data-state="default">Ver itinerario ejemplo en Lucerna</a>
+            </p>
+          </article>
+
+          <article class="card" data-state="default">
+            <span class="badge" data-state="default">Desde 555 CHF / día</span>
+            <h3>Modo Postureta</h3>
+            <p>Enfocado en hoteles boutique con vistas al lago, trenes panorámicos en primera clase, balnearios termales y gastronomía tradicional suiza.</p>
+            <p class="card-footer">
+              <a href="formulario.html" class="btn btn-secondary" data-state="default">Solicitar ruta Postureta</a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- TABLA COMPARATIVA -->
+      <section aria-labelledby="comparativa-modos">
+        <h2 id="comparativa-modos">Comparativa rápida de servicios incluidos</h2>
         <table>
-          <caption>Relación de características según el tipo de experiencia y presupuesto</caption>
+          <caption>Características principales según el modo de viaje seleccionado</caption>
           <thead>
             <tr>
-              <th scope="col">Modo</th>
-              <th scope="col">Presupuesto</th>
-              <th scope="col">Alojamiento</th>
-              <th scope="col">Actividades principales</th>
+              <th scope="col">Aspecto del viaje</th>
+              <th scope="col">Mochilero</th>
+              <th scope="col">Aventura</th>
+              <th scope="col">Fotógrafo</th>
+              <th scope="col">Postureta</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th scope="row">Mochilero</th>
-              <td>Bajo</td>
-              <td>Hostales / Económicos</td>
-              <td>Actividades gratuitas o de bajo coste</td>
+              <th scope="row">Alojamiento tipo</th>
+              <td>Hostal compartido</td>
+              <td>Refugio o cabaña alpina</td>
+              <td>Hotel céntrico 3★</td>
+              <td>Hotel boutique / Spa 4★-5★</td>
             </tr>
             <tr>
-              <th scope="row">Aventura</th>
-              <td>Medio</td>
-              <td>Refugios / Cabañas</td>
-              <td>Montaña, senderismo y deportes al aire libre</td>
+              <th scope="row">Transporte principal</th>
+              <td>Tren regional y bus</td>
+              <td>Tren + teleférico</td>
+              <td>Tren panorámico y barco</td>
+              <td>1ª clase + traslados privados</td>
             </tr>
             <tr>
-              <th scope="row">Fotógrafo</th>
-              <td>Medio / Alto</td>
-              <td>Hoteles con vistas</td>
-              <td>Miradores, lagos y localizaciones fotogénicas</td>
-            </tr>
-            <tr>
-              <th scope="row">Postureta</th>
-              <td>Alto</td>
-              <td>Hoteles exclusivos</td>
-              <td>Lugares populares y restaurantes reconocidos</td>
+              <th scope="row">Ritmo diario</th>
+              <td>Flexible y urbano</td>
+              <td>Físico e intenso</td>
+              <td>Madrugador y visual</td>
+              <td>Relajado y exclusivo</td>
             </tr>
           </tbody>
         </table>
-      </section>
-
-      <!-- Detalle descriptivo de los modos -->
-      <section aria-labelledby="descripcion-modos">
-        <h2 id="descripcion-modos">Detalle de las experiencias</h2>
-        <ul>
-          <li class="card" data-state="default">
-            <h3>Mochilero</h3>
-            <p>Pensado para ajustar el presupuesto al máximo, utilizando alojamientos económicos y priorizando rutas a pie y actividades gratuitas.</p>
-          </li>
-          <li class="card" data-state="default">
-            <h3>Aventura</h3>
-            <p>Enfocado en la naturaleza pura, senderos de montaña y actividades físicas al aire libre.</p>
-          </li>
-          <li class="card" data-state="default">
-            <h3>Fotógrafo</h3>
-            <p>Dirigido a quienes buscan capturar paisajes icónicos, espejos de agua y miradores alpinos. <a href="viaje-detalle.html" class="btn" data-state="default">Consultar ejemplo de itinerario en Lucerna</a>.</p>
-          </li>
-          <li class="card" data-state="default">
-            <h3>Postureta</h3>
-            <p>Diseñado para disfrutar de los destinos más conocidos y concurridos, combinando confort y establecimientos de referencia.</p>
-          </li>
-        </ul>
       </section>
     </main>
 
