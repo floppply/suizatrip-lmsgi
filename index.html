@@ -5,18 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SuizaTrip - Viajes Sorpresa</title>
     <link rel="stylesheet" href="styles.css">
-    <!-- Metadatos básicos y Open Graph (Actividad C3) -->
-    <meta name="description" content="SuizaTrip es una plataforma interactiva que genera viajes sorpresa por Suiza de entre 2 y 5 días.">
+    <meta name="description" content="SuizaTrip es una plataforma interactiva que genera viajes sorpresa por Suiza de entre 1 y 5 días.">
     <meta name="author" content="Florencia Crespo">
     <meta property="og:title" content="SuizaTrip - Viajes Sorpresa">
     <meta property="og:description" content="Descubre la Suiza menos conocida dejando que el sistema decida tu próximo destino.">
   </head>
   <body id="arriba">
-    <!-- Enlace accesible de salto obligatorio (Actividad C5) -->
     <a href="#contenido-principal" class="sr-only">Saltar al contenido principal</a>
 
     <header>
-      <!-- Nombre del sitio sin hiperenlace por ser la página principal -->
       <p class="brand">
         <svg class="brand-logo" viewBox="0 0 36 32" width="32" height="28" aria-hidden="true">
           <rect x="0" y="0" width="36" height="32" rx="6" fill="#D9271C"/>
@@ -24,7 +21,6 @@
         </svg>
         <strong>Suiza<span>Trip</span></strong>
       </p>
-      <!-- Menú de navegación principal -->
       <nav aria-label="Navegación principal">
         <ul>
           <li><strong aria-current="page">Inicio</strong></li>
@@ -36,20 +32,74 @@
       </nav>
     </header>
 
-    <!-- Región semántica principal -->
     <main id="contenido-principal">
-      <section aria-labelledby="bienvenida-titulo">
-        <h1 id="bienvenida-titulo">Descubre Suiza de forma inesperada</h1>
-        <p>Te damos la bienvenida a <strong>SuizaTrip</strong>, una experiencia diferente para descubrir los paisajes, pueblos y aventuras de Suiza.</p>
-        <p>Esta no es una web turística tradicional, sino una web interactiva que genera viajes sorpresa. No tienes que buscar destinos concretos: deja que el sistema decida por ti el destino y las actividades de tu próxima aventura.</p>
-        <!-- Imagen representativa de la página de inicio (sin estilos, solo HTML) -->
-        <img src="img/lucerna.png" alt="Paisaje del lago de Lucerna rodeado de montañas alpinas en Suiza" width="400">
+      <!-- BLOQUE PRINCIPAL DE PRESENTACIÓN -->
+      <section class="hero" aria-labelledby="bienvenida-titulo">
+        <div>
+          <span class="badge" data-state="active">Escapadas sorpresa · 1 a 5 días</span>
+          <h1 id="bienvenida-titulo">Descubre Suiza sin perder horas planificando</h1>
+          <p>Te damos la bienvenida a <strong>SuizaTrip</strong>, una plataforma pensada para viajeros que quieren explorar lagos alpinos, pueblos medievales y rutas de montaña dejando el factor sorpresa en manos de nuestro configurador.</p>
+          <p>Elige tu estilo de viaje, ajusta tu presupuesto diario en francos suizos y nosotros preparamos una ruta a medida conectada por tren y transporte panorámico.</p>
+          <div class="hero-actions">
+            <a href="formulario.html" class="btn" data-state="default">Configurar mi viaje sorpresa</a>
+            <a href="modos.html" class="btn btn-secondary" data-state="default">Explorar los 4 modos</a>
+          </div>
+        </div>
+        <figure>
+          <img src="img/lucerna.png" alt="Paisaje del lago de Lucerna rodeado de montañas alpinas en Suiza" width="500">
+          <figcaption>Lago de Lucerna y los Alpes centrales, uno de los destinos estrella de nuestras rutas.</figcaption>
+        </figure>
       </section>
 
-      <section class="card" data-state="default" aria-labelledby="concepto-titulo">
+      <!-- CÓMO FUNCIONA EN 3 PASOS -->
+      <section aria-labelledby="concepto-titulo">
         <h2 id="concepto-titulo">¿Cómo funciona SuizaTrip?</h2>
-        <p>Introduce la duración de tu escapada (entre 1 y 5 días), tu presupuesto estimado y la experiencia que buscas. El sistema se encargará del resto proponiéndote un itinerario único.</p>
-        <p><a href="viaje-detalle.html" class="btn" data-state="default">Ver ejemplo de itinerario sorpresa: 3 días en Lucerna</a></p>
+        <div class="cards-grid">
+          <article class="card" data-state="default">
+            <span class="badge" data-state="default">Paso 1 · Estilo</span>
+            <h3>Elige tu modo de viajar</h3>
+            <p>Selecciona entre <strong>Mochilero</strong>, <strong>Aventura</strong>, <strong>Fotógrafo</strong> o <strong>Postureta</strong> según el ritmo, el tipo de alojamiento y las actividades que prefieras.</p>
+          </article>
+
+          <article class="card" data-state="default">
+            <span class="badge" data-state="default">Paso 2 · Presupuesto</span>
+            <h3>Ajusta días y gasto diario</h3>
+            <p>Configura escapadas de <strong>1 a 5 días</strong> con estimaciones transparentes en CHF para alojamiento, comida, transporte local y seguro de viaje.</p>
+          </article>
+
+          <article class="card" data-state="default">
+            <span class="badge" data-state="default">Paso 3 · Destino</span>
+            <h3>Recibe tu ruta sorpresa</h3>
+            <p>Obtén un itinerario organizado día por día con miradores, horarios recomendados y conexiones ferroviarias listas para disfrutar.</p>
+          </article>
+        </div>
+        <p style="margin-top: var(--spacing-md);">
+          <a href="viaje-detalle.html" class="btn" data-state="default">Ver ejemplo real: Itinerario de 3 días en Lucerna</a>
+        </p>
+      </section>
+
+      <!-- INFORMACIÓN PRÁCTICA SOBRE SUIZA -->
+      <section aria-labelledby="info-suiza-titulo">
+        <h2 id="info-suiza-titulo">Claves prácticas antes de viajar a Suiza</h2>
+        <div class="cards-grid">
+          <article class="card" data-state="default">
+            <h3>Moneda y pagos (CHF)</h3>
+            <p>Suiza no pertenece a la zona euro; su moneda oficial es el <strong>Franco Suizo (CHF)</strong>. El pago con tarjeta está extendido en todo el país, incluso en refugios de montaña.</p>
+            <p><a href="tabla.html">Consultar tabla de costes diarios</a></p>
+          </article>
+
+          <article class="card" data-state="default">
+            <h3>Red ferroviaria SBB</h3>
+            <p>Los trenes suizos destacan por su puntualidad y conectan ciudades, lagos y puertos alpinos. Con el <em>Swiss Travel Pass</em> puedes moverte de forma ilimitada.</p>
+            <p><a href="galeria.html">Ver destinos conectados por tren</a></p>
+          </article>
+
+          <article class="card" data-state="default">
+            <h3>Cuatro idiomas y cultura</h3>
+            <p>Según el cantón que te toque en tu ruta sorpresa escucharás <strong>alemán, francés, italiano o romanche</strong>, aunque en zonas turísticas podrás comunicarte en inglés sin problema.</p>
+            <p><a href="modos.html">Descubrir experiencias por zona</a></p>
+          </article>
+        </div>
       </section>
     </main>
 
