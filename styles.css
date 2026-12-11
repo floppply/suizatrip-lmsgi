@@ -34,6 +34,7 @@
   --border-radius-md: 10px;
   --border-radius-pill: 999px;
   --shadow-sm: 0 1px 3px rgba(27, 73, 116, 0.08);
+  --shadow-md: 0 6px 16px rgba(27, 73, 116, 0.14);
   --transition-base: all 180ms ease;
 }
 
@@ -237,6 +238,7 @@ figure {
   padding: var(--spacing-md);
   border: 1px solid var(--color-border);
   border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-md);
   margin-bottom: var(--spacing-lg);
 }
 
@@ -523,7 +525,7 @@ small {
 .card[data-state="hover"],
 .card[data-state="default"]:hover {
   border-color: var(--color-navy);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-md);
 }
 
 .card[data-state="active"] {
