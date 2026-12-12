@@ -493,6 +493,13 @@ small {
   cursor: not-allowed;
 }
 
+.btn[data-state="loading"] {
+  background-color: var(--color-navy);
+  border-color: var(--color-navy);
+  color: var(--color-on-dark);
+  cursor: wait;
+}
+
 .btn-secondary[data-state="default"] {
   background-color: var(--color-bg);
   border-color: var(--color-navy);
